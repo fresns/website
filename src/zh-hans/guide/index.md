@@ -4,7 +4,7 @@
 
 ## 手动下载安装包
 
-> [下载 .zip](https://assets.fresns.org/latest.zip)
+> [下载 .zip](https://app.fresns.org/latest.zip)
 
 ## 基于 Composer 下载
 

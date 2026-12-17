@@ -4,7 +4,7 @@
 
 ## Download via Package
 
-> [Download .zip](https://assets.fresns.org/latest.zip)
+> [Download .zip](https://app.fresns.org/latest.zip)
 
 ## Download via Composer
 

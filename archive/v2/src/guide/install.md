@@ -30,7 +30,7 @@ Before you install Fresns, it's important to check that your server meets the re
 ## Download
 
 ::: tip Option 1: Download via Package
-- [Download Fresns](https://assets.fresns.org/latest.zip)
+- [Download Fresns](https://app.fresns.org/latest.zip)
 :::
 
 ::: tip Option 2: Download via Composer
