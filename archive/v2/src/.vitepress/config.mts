@@ -107,7 +107,7 @@ export default defineConfig({
                     '/zh-hans/community/': sidebarCommunityForZh(),
                     '/zh-hans/contributing/': sidebarCommunityForZh(),
                 },
-=
+
                 returnToTopLabel: '返回顶部',
                 sidebarMenuLabel: '菜单',
                 darkModeSwitchLabel: '深色模式',
