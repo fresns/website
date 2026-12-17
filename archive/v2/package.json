@@ -1,0 +1,17 @@
+{
+  "name": "Fresns",
+  "version": "2.0.0",
+  "description": "Cross-platform general-purpose multiple content forms social network service software.",
+  "homepage": "https://fresns.org/",
+  "repository": "https://github.com/fresns/website",
+  "author": "Jevan Tang",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "vitepress": "^2.0.0-alpha.21"
+  },
+  "scripts": {
+    "docs:dev": "vitepress dev src",
+    "docs:build": "vitepress build src",
+    "docs:preview": "vitepress preview src"
+  }
+}
