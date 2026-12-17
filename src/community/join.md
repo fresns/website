@@ -30,7 +30,7 @@ We appreciate small, focused PRs. If you'd like to make an extremely large chang
 
 ### Contribute Code
 
-As with any project, there are rules to contributing. To ensure that we can help you or accept your pull request as quickly as possible, please read [the contributing guide](/contributing/).
+As with any project, there are rules to contributing. To ensure that we can help you or accept your pull request as quickly as possible, please read [the contributing guide](../contributing/index.md).
 
 After that, you'll be ready to contribute to Fresns core repositories:
 
