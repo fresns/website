@@ -20,8 +20,8 @@ Fresns 项目遵循 `Apache-2.0` 开源许可证，覆盖网页、小程序、iO
 
 | 微信赞赏码 |
 | :---: |
-| ![微信赞赏码](https://assets.fresns.cn/wikis/qr-wechatpay-reward.jpg) |
+| ![微信赞赏码](https://assets.fresns.org/images/wikis/qr-wechatpay-reward.jpg) |
 
 | 微信 | 支付宝 |
 | :---: | :---: |
-| ![微信](https://assets.fresns.cn/wikis/qr-wechatpay.png) | ![支付宝](https://assets.fresns.cn/wikis/qr-alipay.png) |
+| ![微信](https://assets.fresns.org/images/wikis/qr-wechatpay.png) | ![支付宝](https://assets.fresns.org/images/wikis/qr-alipay.png) |
