@@ -12,7 +12,7 @@ Fresns 是一款免费开源的社交网络服务软件，专为跨平台而打�
 
 ::: tip 说明：
 - 使用者请阅读[安装教程](../guide/install.md)和[运营文档](operating.md)；
-- 扩展插件开发者请阅读[扩展文档](https://docs.fresns.org/zh-hans/extensions/extensions/)和[数据字典](https://docs.fresns.org/zh-hans/extensions/database/)；
+- 扩展插件开发者请阅读[扩展文档](https://docs.fresns.org/zh-hans/extensions/development/)和[数据字典](https://docs.fresns.org/zh-hans/extensions/database/)；
 - 客户端开发者（网站端、小程序、App）请阅读 [API 文档](https://docs.fresns.org/zh-hans/clients/api/)。
 :::
 
