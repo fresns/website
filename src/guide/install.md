@@ -7,7 +7,7 @@ Before you install Fresns, it's important to check that your server meets the re
 | Environment | Services |
 | --- | --- |
 | Web Server<br>`Choose any one` | Nginx<br>Apache<br>Caddy<br>IIS |
-| PHP Version | PHP 8.2 or greater |
+| PHP Version | PHP 8.3 or greater |
 | PHP Extensions | `mbstring`, `fileinfo`, `opcache` |
 | PHP Functions | `symlink`, `putenv`, `proc_open`, `shell_exec`, `passthru`<br>`pcntl_signal`, `pcntl_alarm`, `pcntl_async_signals` |
 | Package Manager | Composer 2.5 or greater |

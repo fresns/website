@@ -7,7 +7,7 @@
 ### 软件版本
 
 - 安装了 Nginx 或者 Apache
-- 安装了 PHP-8.2 或者 PHP-8.3
+- 安装了 PHP-8.3 或更高版本
 - 安装了 MySQL 5.7 或者 MySQL 8.0
 
 ### 推荐方案
@@ -59,7 +59,7 @@
 
 ### PHP 版本
 
-- 不低于 PHP 8.2
+- 不低于 PHP 8.3
 
 ![PHP](https://assets.fresns.org/images/wikis/guides/baota-php-version.png)
 
