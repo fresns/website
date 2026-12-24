@@ -88,6 +88,33 @@ TRUSTED_PROXIES=173.245.48.0/20,103.21.244.0/22,103.22.200.0/22,103.31.4.0/22,14
 ```
 :::
 
+## HTTP Proxy
+
+If your server cannot access the Internet directly, or access is slow, you can configure an HTTP proxy in `.env`. It is empty by default, which means no proxy is used.
+
+```ini
+HTTP_PROXY=http://127.0.0.1:7890
+```
+
+- It is used when Fresns accesses external networks, such as checking for new versions, downloading upgrade packages, connecting to the app marketplace, and running Composer to install or update extension packages.
+- Both `http` and `https` requests go through this proxy.
+
+> `HTTP_PROXY` is the proxy for outbound requests from your server, while `TRUSTED_PROXIES` is for trusting the proxy (e.g. CDN) in front of your site. They are not related to each other.
+
+## CLI Path
+
+Fresns needs to run the `php` and `composer` commands when upgrading or installing plugins. By default they are looked up automatically, in the directory of the running PHP, the system `PATH`, and common directories such as `/usr/local/bin` and `/usr/bin`.
+
+If the commands cannot be found, or the wrong PHP version is used, you can specify their directories in `.env`. The directories you specify are searched first.
+
+```ini
+CLI_PATH=/www/server/php/84/bin:/opt/composer/bin
+```
+
+- Enter the directory where the command is located, not the path of the command file itself. For example, if the command is `/www/server/php/84/bin/php`, enter `/www/server/php/84/bin`.
+- Separate multiple directories with a colon `:` (semicolon `;` on Windows).
+- You can run `which php` and `which composer` in the server terminal to see where the commands are located.
+
 ## Cache Config
 
 You may specify which cache driver you would like to be used by default throughout your application. Fresns supports popular caching backends like `Memcached`, `Redis`, `DynamoDB`, and relational databases out of the box. In addition, a file based cache driver is available, while `array` and `null` cache drivers provide convenient cache backends for your automated tests.
